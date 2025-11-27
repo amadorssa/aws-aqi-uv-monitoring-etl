@@ -47,7 +47,7 @@ El sistema implementa una arquitectura de **data lake** desacoplada, con dos est
    - Evalúa si se superan los umbrales configurables:
      - `european_aqi > 100` 
      - `uv_index > 8`) 
-   - Cuando se supera un umbral, publica una notificación en **Amazon SNS** (correo / SMS).  
+   - Cuando se supera un umbral, publica una notificación en **Amazon SNS** y la envía por correo electrónico a los suscriptores.  
    - Implementa lógica de anti-spam usando DynamoDB para evitar fatiga de alertas.
   
 5. **Catálogo y Análisis**  
