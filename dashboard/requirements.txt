@@ -1,0 +1,5 @@
+streamlit
+awswrangler
+pandas
+altair
+boto3
